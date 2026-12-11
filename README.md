@@ -10,3 +10,7 @@ i really hope what it will usefull for u and u will get smth new for u
 this project shuld not to be copyright by someone else, all issues and about question ask in my instagram page
 
 ![Image alt](https://github.com/AndyMagwayer/sliding-img-css-onl/blob/main/Pure-CSS-Flip-Card.gif)
+
+## Replace the artwork on one card
+
+[`index.html`](index.html) keeps the background inside `.card-front` and uses `.design-container` on `.card-back`. Customize one card at a time, keeping the parent `.flip-card` and both faces intact. Compare the face change and back content before applying the same design to the rest.
