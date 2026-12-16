@@ -10,3 +10,7 @@ i really hope what it will usefull for u and u will get smth new for u
 this project shuld not to be copyright by someone else, all issues and about question ask in my instagram page
 
 ![Image alt](https://github.com/AndyMagwayer/sliding-img-css-onl/blob/main/Pure-CSS-Flip-Card.gif)
+
+## Independent per-card color controls
+
+Each `.flip-card-container` can override `--hue` inline. The stylesheet derives `--primary`, `--dark` and `--grey` from this single value. To recolor just one card without touching the photographs, change the wrapper’s hue while preserving the shared saturation and lightness values.
